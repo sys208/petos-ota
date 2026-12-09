@@ -1,0 +1,15 @@
+{
+  "version": "0.1.1",
+  "url": "https://raw.githubusercontent.com/sys208/petos-ota/main/ota/petos-0.1.1.bin",
+  "size": 1585152,
+  "sha256": "312f2089e736e56f14afc29d20d99f7e5036a79222b8ef5d613a59426cde2a7f",
+  "sig": "Vk0qTyIjTk4SBK3AQdHsC7HDiqs7iPf6zm4v+AhzIahy4MZb03+5bYk7u9ul86cYhtx3iYpvUjB76gU7M/USLkKqmXWRgh51XpYYjQuqRAIoWvYaYMsSGSSDWcqnSXvNDmPuHsMSBUIEUDuhr1jYi2bsC88Gff4I4mdWYDYgHJ6yM5ze5O21L1BlDa8Ne6BPYa+RZCUeLp5tFt1z4AcRaU3ZtFEL043MN8SZrIRf+ChPQnGgnslTfYWwEETbSRSLZIQIqdUxNGS61qGwJHaTxnimf1MbPa04Lydlk8XHPWU5hlC1beOqlgwQmQPTE0j6HeRsHxST1lb+sL2zqtN8xQ==",
+  "notes": "첫 업데이트 시험",
+  "min_fw": "0.1.0",
+  "key_id": "837466b1",
+  "changes": [
+    "첫 인터넷 업데이트 시험",
+    "버튼 반응이 빨라졌어요",
+    "늦게 켜지는 화면도 잡아요"
+  ]
+}

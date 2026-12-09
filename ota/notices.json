@@ -1,0 +1,12 @@
+{
+  "notices": [
+    {
+      "id": 1,
+      "date": "2026-12-10",
+      "title": "PetOS 첫 공지",
+      "body": "인터넷 업데이트가 생겼어요. 충전 중에 메뉴 > 업데이트에서 받아요."
+    }
+  ],
+  "key_id": "837466b1",
+  "sig": "zStY7jAi5+cFrrerssLEIQnLcbcLKNROpXfF+Ed2IcNLp348nn9b4roL4lQpcE+lpSQR5VWYNNNYnDuZfgUUl6/TgiNyHb5Aigx8PQEC+1rgbmwS/AE2ALB8sSYf7U0xNQNjGkozhkxEHrSqSoAlcPnyLgRUo4PNjXttRpEmDhl4+wS+9W2crm+VavuW40Od0+BHtvG9zBhnps/aFCxL6XoiIO0L73OG03lbbpCI4oBMQ8BM7Pn7ruZUXUHVIFjDVOfon9qzKbiFhHPNPWS9uu1ICLWkdxW7sh+NMfvWTzkhar9gClWIJzxJWm379GqjCZrSad0Q1XqXB1sW0SUJ9g=="
+}
