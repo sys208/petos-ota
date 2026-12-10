@@ -1,15 +1,17 @@
 {
-  "version": "0.1.1",
-  "url": "https://raw.githubusercontent.com/sys208/petos-ota/main/ota/petos-0.1.1.bin",
-  "size": 1585152,
-  "sha256": "312f2089e736e56f14afc29d20d99f7e5036a79222b8ef5d613a59426cde2a7f",
-  "sig": "Vk0qTyIjTk4SBK3AQdHsC7HDiqs7iPf6zm4v+AhzIahy4MZb03+5bYk7u9ul86cYhtx3iYpvUjB76gU7M/USLkKqmXWRgh51XpYYjQuqRAIoWvYaYMsSGSSDWcqnSXvNDmPuHsMSBUIEUDuhr1jYi2bsC88Gff4I4mdWYDYgHJ6yM5ze5O21L1BlDa8Ne6BPYa+RZCUeLp5tFt1z4AcRaU3ZtFEL043MN8SZrIRf+ChPQnGgnslTfYWwEETbSRSLZIQIqdUxNGS61qGwJHaTxnimf1MbPa04Lydlk8XHPWU5hlC1beOqlgwQmQPTE0j6HeRsHxST1lb+sL2zqtN8xQ==",
-  "notes": "첫 업데이트 시험",
+  "version": "0.1.2",
+  "url": "https://raw.githubusercontent.com/sys208/petos-ota/main/ota/petos-0.1.2.bin",
+  "size": 1596080,
+  "sha256": "3a298f7618e5916e30692d5fe40bf8d8a5fa83c5436138b0abaf3100f59f9f72",
+  "sig": "dQoLBVckZGOZq2hKpqdP7HLwfty4+A6HzTN7z4+KvSxxjFkz3nDRaiskX8+eXISlHIhcoM0RaEhvie9lmtPNSMZAyjGo5mrFVh/EBEDAASb4LeGj6XXLXoEnMXHf4elEVgbt4+sLLKMTeTy9x+hk74eavDnGTj6tKcQy0Qrhx/iLZ3BHMcXXFW4rit78B8qFjjVjoHAje66vceExxCaY7plGDZwmuGutsOwMCF6qa5WshvCfdZp+ei0B0zCos4LvyjTCySxIxc6Gg53PfF71GjVeW0CaQvanzEcL/XwxlcguRvQoyiFGtp8fBDFR0lvdvOSsH0nzREXd3WIkY2DOtw==",
+  "notes": "와이파이·충전 개선",
   "min_fw": "0.1.0",
   "key_id": "837466b1",
   "changes": [
-    "첫 인터넷 업데이트 시험",
-    "버튼 반응이 빨라졌어요",
-    "늦게 켜지는 화면도 잡아요"
+    "학교 와이파이 연결 개선",
+    "실패하면 이유 번호 표시",
+    "USB 꽂으면 충전 인식",
+    "버튼 씹힘 수정",
+    "충전 화면 스위치 안내"
   ]
 }
