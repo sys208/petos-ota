@@ -1,18 +1,18 @@
 {
-  "version": "0.1.3",
-  "url": "https://raw.githubusercontent.com/sys208/petos-ota/main/ota/petos-0.1.3.bin",
-  "size": 1612048,
-  "sha256": "37db539be847cea88dc2c21d35acbb2f147a6fafa16c7f869237577fd34331db",
-  "sig": "hRhYWfDN8yt7QhUuhRxvAfuJ7J+2pTMpI+jQEHy/tOCpIgCX32SKWeGFGugIwQDTFyWGXXE7SvS25EPX+3OodbqWrxhGBqabFLR+738i85HyD1hW1HM/77ki3w8iL3z65uMaZWZCXZ/LnJ2Bdm/WFDHqhQp38hhYim8nrxsAlmDm9qLIX79J+FcE1QMG1EMxoEvc9d7lmGhjLJngt4vV/pLDsDfrfMDOOiENuLz4CY3BTqOZPwN2Adw5iKFotL1ypjKe7ARxnuhLHcN8ouGx75DhswamfPNRzTjbFdM8BMS3XBvdv5EmShXrTX3zg2uOvNV5R/2z994bTgDcwaVkvQ==",
-  "notes": "두더지 잡기, QR, 버그 수정",
+  "version": "0.2.0",
+  "url": "https://raw.githubusercontent.com/sys208/petos-ota/main/ota/petos-0.2.0.bin",
+  "size": 1696560,
+  "sha256": "ab1f447690e76f34f9a49e54af6aa9caafdb3b6a4df228fff0eb2234b3faf2c4",
+  "sig": "gTujwIKBP3hMgM155vsrd7rOO/LkaEllq04H96zjdZ4x9LFzUmLPdF0gGZEwEKDAJu84ZBNQRnwtOG0bz94ugJrNNjGZ2T2hjLnu1hHnJXEAHQWpbttYdrzH++IS/O+JZZVzxeg/NFnAjKcEWk0nwLJvyXj0+NBi3DlyDTteFEkIa9JtIBdP5SeFx19QrKxKDq0eRf5Uvra1XprzumBPBBJg01guo+gclVOHU2wx9g8kg1snj7lAekIvWXl7fHydvvENx10l+jViUcR/CIMv/UWuu9WKoyOKEASILVr4RzrN+tMUfITICxxToGOwmeQnYJbXe5P45RF8+eBYznDiCg==",
+  "notes": "친구·온라인·급식",
   "min_fw": "0.1.0",
   "key_id": "837466b1",
   "changes": [
-    "새 게임: 두더지 잡기",
-    "폰 연결에 와이파이 QR 코드",
-    "밤에도 화면 밝기 조절 돼요",
-    "시계는 메뉴로, 뒤로가기 고침",
-    "게임 중 방치하면 잠들어요",
-    "연속 방문 유지 등 버그 수정"
+    "친구 신청 창, 친구 정보 화면",
+    "온라인 친구: 선물·놀러가기",
+    "만난 친구는 집에서 자동 연결",
+    "충전 중 친구와 실시간 대결",
+    "펫이 급식·학사일정 알려줘요",
+    "화면에서 코드로 친구 신청"
   ]
 }
